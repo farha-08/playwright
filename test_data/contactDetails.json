@@ -1,0 +1,17 @@
+[
+    {
+  
+     "name": "Lionel Messi",
+     "street1": "Royal Road",
+     "street2": "",
+     "city": "Curepipe",
+     "country": "Mauritius",
+     "postalCode": "742CU",
+     "home": "",
+     "mobile": "54123687",
+     "work": "1452369",
+     "workMail": "fa3r@company.com",
+     "other": "far300@gmail.com",  
+     "filePath": "test_data/contact.txt"
+}
+]

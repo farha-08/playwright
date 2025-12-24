@@ -1,0 +1,17 @@
+[
+    {
+        "projectName":"ACME",
+        "activityName": "Administration",
+        "hours":["02:00","01:10","00:50","03:50","05:00","02:00","02:40"]
+    },
+    {
+        "projectName":"Apache",
+            "activityName": "Bug Fixes",
+            "hours":["01:00","00:10","00:30","03:50","05:00","01:30","02:40"]
+    },
+    {
+        "projectName":"Fresh",
+            "activityName": "Implementation",
+            "hours":["02:00","01:10","00:50","03:50","05:00","02:00","02:40"]
+    }
+]
